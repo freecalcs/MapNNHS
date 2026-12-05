@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,9 +7,7 @@
 <title>North Student Hub</title>
 
 <style>
-* {
-  box-sizing: border-box;
-}
+* { box-sizing: border-box; }
 
 body {
   margin: 0;
@@ -16,15 +15,10 @@ body {
   color: #26354b;
   background-color: #f3e8ca;
   background-image:
-    radial-gradient(ellipse at 15% 20%, #fff9e8 0%, transparent 40%),
-    radial-gradient(ellipse at 85% 75%, #ddc99c 0%, transparent 40%),
-    repeating-linear-gradient(
-      35deg,
-      transparent 0px,
-      transparent 55px,
-      rgba(130, 100, 55, 0.05) 56px,
-      transparent 58px
-    );
+    radial-gradient(ellipse at 15% 20%, #fff9e8, transparent 40%),
+    radial-gradient(ellipse at 85% 75%, #ddc99c, transparent 40%),
+    repeating-linear-gradient(35deg, transparent 0 55px,
+      rgba(130,100,55,.05) 56px, transparent 58px);
 }
 
 header {
@@ -37,9 +31,9 @@ header {
 
 .logo {
   width: 105px;
-  height: 85px;
-  margin: 0 auto 10px;
+  height: 90px;
   display: block;
+  margin: 0 auto 10px;
 }
 
 header h1 {
@@ -52,9 +46,7 @@ header p {
   color: #e8dfca;
 }
 
-nav {
-  margin-top: 20px;
-}
+nav { margin-top: 20px; }
 
 nav a {
   color: white;
@@ -63,9 +55,7 @@ nav a {
   font-weight: bold;
 }
 
-nav a:hover {
-  color: #f0cf82;
-}
+nav a:hover { color: #f0cf82; }
 
 main {
   max-width: 900px;
@@ -74,12 +64,12 @@ main {
 }
 
 .card {
-  background: rgba(255, 251, 238, 0.9);
+  background: rgba(255,251,238,.9);
   border: 1px solid #d6c39a;
   border-radius: 18px;
   padding: 28px;
   margin-bottom: 25px;
-  box-shadow: 0 6px 18px rgba(75, 57, 27, 0.09);
+  box-shadow: 0 6px 18px rgba(75,57,27,.09);
 }
 
 h2 {
@@ -107,7 +97,7 @@ h2 {
   font-weight: bold;
   margin-top: 15px;
   box-shadow: 0 4px 0 #172944;
-  transition: 0.2s;
+  transition: .2s;
 }
 
 .launch-button:hover {
@@ -126,9 +116,7 @@ h2 {
   margin-top: 10px;
 }
 
-.feedback-button:hover {
-  background: #d8b66d;
-}
+.feedback-button:hover { background: #d8b66d; }
 
 footer {
   text-align: center;
@@ -139,19 +127,10 @@ footer {
   border-top: 5px solid #c49b4a;
 }
 
-@media (max-width: 600px) {
-  header h1 {
-    font-size: 30px;
-  }
-
-  nav a {
-    display: inline-block;
-    margin: 8px;
-  }
-
-  .card {
-    padding: 20px;
-  }
+@media(max-width:600px) {
+  header h1 { font-size: 30px; }
+  nav a { display: inline-block; margin: 8px; }
+  .card { padding: 20px; }
 }
 </style>
 </head>
@@ -160,38 +139,52 @@ footer {
 
 <header>
 
-  <!-- School building on a folded map logo -->
-  <svg class="logo" viewBox="0 0 120 95"
-       xmlns="http://www.w3.org/2000/svg">
+  <!-- School building with GPS location symbol -->
+  <svg class="logo" viewBox="0 0 120 100"
+       xmlns="http://www.w3.org/2000/svg"
+       role="img" aria-label="School building with GPS symbol">
 
-    <path d="M8 65 L35 49 L60 62 L86 46 L112 61
-             L112 83 L86 69 L60 84 L35 70 L8 85 Z"
+    <!-- Folded map underneath -->
+    <path d="M7 70 L35 55 L60 68 L87 53 L113 67
+             L113 91 L87 77 L60 92 L35 78 L7 93 Z"
           fill="#e8c982" stroke="#f6e7c1"
-          stroke-width="2"/>
+          stroke-width="2.5" stroke-linejoin="round"/>
 
-    <path d="M35 49 L35 29 L60 13 L86 29 L86 49"
-          fill="#f8e7b8" stroke="#243b60"
-          stroke-width="3"/>
+    <!-- School building -->
+    <path d="M28 56 V32 L60 12 L92 32 V56 Z"
+          fill="#f8e7b8" stroke="#c49b4a"
+          stroke-width="3" stroke-linejoin="round"/>
 
-    <path d="M29 30 L60 10 L92 30"
-          fill="none" stroke="#c49b4a"
-          stroke-width="5" stroke-linecap="round"/>
+    <!-- Roof -->
+    <path d="M20 33 L60 7 L100 33"
+          fill="none" stroke="#f0cf82"
+          stroke-width="5" stroke-linecap="round"
+          stroke-linejoin="round"/>
 
-    <rect x="45" y="34" width="30" height="19"
-          fill="#9bb6cf" stroke="#243b60"
-          stroke-width="2"/>
+    <!-- School windows -->
+    <rect x="36" y="36" width="13" height="12"
+          fill="#9bb6cf" stroke="#243b60" stroke-width="2"/>
+    <rect x="71" y="36" width="13" height="12"
+          fill="#9bb6cf" stroke="#243b60" stroke-width="2"/>
 
-    <rect x="56" y="41" width="9" height="12"
-          fill="#243b60"/>
+    <!-- School entrance -->
+    <rect x="52" y="39" width="16" height="17"
+          fill="#243b60" rx="2"/>
 
-    <path d="M60 4 V12 M55 8 H65"
-          stroke="#f0cf82" stroke-width="2.5"/>
+    <!-- GPS pin inside building -->
+    <path d="M60 19 C52 19 47 25 47 32
+             C47 41 60 50 60 50
+             C60 50 73 41 73 32
+             C73 25 68 19 60 19 Z"
+          fill="#c49b4a" stroke="#243b60" stroke-width="2.5"/>
+
+    <circle cx="60" cy="31" r="5"
+            fill="#fff9e8" stroke="#243b60" stroke-width="2"/>
 
   </svg>
 
   <h1>North Student Hub</h1>
   <p>Naperville North High School • Student-made resource</p>
-  <p>Explore your school. Find your way. Stay connected.</p>
 
   <nav>
     <a href="#map">Indoor Map</a>
@@ -212,32 +205,28 @@ footer {
   </section>
 
   <section class="card map-area" id="map">
-
     <div class="compass">🧭</div>
 
     <h2>Explore the Indoor School Map</h2>
 
     <p>
-      Need help finding a classroom, hallway, or
-      another location? Open the interactive map below.
+      Need help finding a classroom, hallway, or another
+      location? Open the interactive map below.
     </p>
 
-    <a
-      class="launch-button"
-      href="https://app.mappedin.com/map/6b0e3013520c7c000c128ccc"
-      target="_blank"
-      rel="noopener noreferrer">
+    <a class="launch-button"
+       href="https://app.mappedin.com/map/6b0e3013520c7c000c128ccc"
+       target="_blank"
+       rel="noopener noreferrer">
       Launch Interactive Map ↗
     </a>
 
     <p style="font-size:13px; margin-top:18px;">
       The interactive map opens in a new tab.
     </p>
-
   </section>
 
   <section class="card" id="feedback">
-
     <h2>Help Improve North Student Hub</h2>
 
     <p>
@@ -246,14 +235,12 @@ footer {
       website better for everyone.
     </p>
 
-    <a
-      class="feedback-button"
-      href="https://docs.google.com/forms/d/1UM3m6ovXRo2dHYUUwcgv6phbDl0iTkU7fphpUUU-DgE/viewform"
-      target="_blank"
-      rel="noopener noreferrer">
+    <a class="feedback-button"
+       href="https://docs.google.com/forms/d/1UM3m6ovXRo2dHYUUwcgv6phbDl0iTkU7fphpUUU-DgE/viewform"
+       target="_blank"
+       rel="noopener noreferrer">
       Share Feedback
     </a>
-
   </section>
 
 </main>
