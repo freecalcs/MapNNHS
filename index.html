@@ -29,11 +29,24 @@ header {
   border-bottom: 6px solid #c49b4a;
 }
 
+.brand-mark {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin: 0 auto 15px;
+  flex-wrap: wrap;
+}
+
 .logo {
-  width: 105px;
-  height: 90px;
-  display: block;
-  margin: 0 auto 10px;
+  width: 150px;
+  height: 100px;
+}
+
+.husky-logo {
+  width: 85px;
+  height: 100px;
+  object-fit: contain;
 }
 
 header h1 {
@@ -139,49 +152,60 @@ footer {
 
 <header>
 
-  <!-- School building with GPS location symbol -->
-  <svg class="logo" viewBox="0 0 120 100"
+
+<div class="brand-mark">
+
+  <!-- Wide school building with GPS pin -->
+  <svg class="logo" viewBox="0 0 180 120"
        xmlns="http://www.w3.org/2000/svg"
        role="img" aria-label="School building with GPS symbol">
 
-    <!-- Folded map underneath -->
-    <path d="M7 70 L35 55 L60 68 L87 53 L113 67
-             L113 91 L87 77 L60 92 L35 78 L7 93 Z"
-          fill="#e8c982" stroke="#f6e7c1"
-          stroke-width="2.5" stroke-linejoin="round"/>
+    <!-- Main school building -->
+    <rect x="12" y="35" width="156" height="72"
+          rx="3" fill="#f8f5ed" stroke="#f26a21" stroke-width="4"/>
 
-    <!-- School building -->
-    <path d="M28 56 V32 L60 12 L92 32 V56 Z"
-          fill="#f8e7b8" stroke="#c49b4a"
-          stroke-width="3" stroke-linejoin="round"/>
+    <!-- Flat roof and school name panel -->
+    <rect x="7" y="25" width="166" height="13"
+          rx="2" fill="#f26a21"/>
+    <rect x="48" y="43" width="84" height="17"
+          rx="2" fill="#243b60"/>
+    <text x="90" y="55" text-anchor="middle"
+          font-size="10" font-weight="bold"
+          fill="white">NORTH</text>
 
-    <!-- Roof -->
-    <path d="M20 33 L60 7 L100 33"
-          fill="none" stroke="#f0cf82"
-          stroke-width="5" stroke-linecap="round"
-          stroke-linejoin="round"/>
+    <!-- Classroom windows -->
+    <g fill="#8db5d5" stroke="#243b60" stroke-width="2">
+      <rect x="23" y="68" width="20" height="19"/>
+      <rect x="49" y="68" width="20" height="19"/>
+      <rect x="111" y="68" width="20" height="19"/>
+      <rect x="137" y="68" width="20" height="19"/>
+    </g>
 
-    <!-- School windows -->
-    <rect x="36" y="36" width="13" height="12"
-          fill="#9bb6cf" stroke="#243b60" stroke-width="2"/>
-    <rect x="71" y="36" width="13" height="12"
-          fill="#9bb6cf" stroke="#243b60" stroke-width="2"/>
+    <!-- Central entrance -->
+    <rect x="77" y="70" width="26" height="37"
+          rx="2" fill="#243b60"/>
+    <rect x="82" y="75" width="16" height="12"
+          fill="#8db5d5"/>
 
-    <!-- School entrance -->
-    <rect x="52" y="39" width="16" height="17"
-          fill="#243b60" rx="2"/>
+    <!-- GPS pin -->
+    <path d="M90 61 C79 61 73 69 73 79
+             C73 92 90 105 90 105
+             C90 105 107 92 107 79
+             C107 69 101 61 90 61Z"
+          fill="#f26a21" stroke="white" stroke-width="2"/>
+    <circle cx="90" cy="78" r="5" fill="white"/>
 
-    <!-- GPS pin inside building -->
-    <path d="M60 19 C52 19 47 25 47 32
-             C47 41 60 50 60 50
-             C60 50 73 41 73 32
-             C73 25 68 19 60 19 Z"
-          fill="#c49b4a" stroke="#243b60" stroke-width="2.5"/>
-
-    <circle cx="60" cy="31" r="5"
-            fill="#fff9e8" stroke="#243b60" stroke-width="2"/>
-
+    <!-- Ground -->
+    <path d="M4 109 H176" stroke="#f26a21" stroke-width="4"/>
   </svg>
+
+  <!-- Naperville North Huskies emblem -->
+  <img class="husky-logo"
+       src="https://www.realclipart.com/png/middle/334-3346029_naperville-north-high-school-naperville-north-high-school-huskies.png"
+       alt="Naperville North Huskies logo">
+
+</div>
+
 
   <h1>North Student Hub</h1>
   <p>Naperville North High School • Student-made resource</p>
