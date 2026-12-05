@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>North Student Hub</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #26354b;
+  background-color: #f3e8ca;
+  background-image:
+    radial-gradient(ellipse at 15% 20%, #fff9e8 0%, transparent 40%),
+    radial-gradient(ellipse at 85% 75%, #ddc99c 0%, transparent 40%),
+    repeating-linear-gradient(
+      35deg,
+      transparent 0px,
+      transparent 55px,
+      rgba(130, 100, 55, 0.05) 56px,
+      transparent 58px
+    );
+}
+
+header {
+  background: #243b60;
+  color: white;
+  padding: 28px 20px;
+  text-align: center;
+  border-bottom: 6px solid #c49b4a;
+}
+
+.logo {
+  width: 105px;
+  height: 85px;
+  margin: 0 auto 10px;
+  display: block;
+}
+
+header h1 {
+  margin: 5px 0;
+  font-size: 38px;
+}
+
+header p {
+  margin: 8px 0;
+  color: #e8dfca;
+}
+
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: #f0cf82;
+}
+
+main {
+  max-width: 900px;
+  margin: 35px auto;
+  padding: 0 18px;
+}
+
+.card {
+  background: rgba(255, 251, 238, 0.9);
+  border: 1px solid #d6c39a;
+  border-radius: 18px;
+  padding: 28px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 18px rgba(75, 57, 27, 0.09);
+}
+
+h2 {
+  color: #243b60;
+  margin-top: 0;
+}
+
+.map-area {
+  text-align: center;
+  padding: 35px 15px;
+}
+
+.compass {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+.launch-button {
+  display: inline-block;
+  background: #243b60;
+  color: white;
+  text-decoration: none;
+  padding: 15px 26px;
+  border-radius: 30px;
+  font-weight: bold;
+  margin-top: 15px;
+  box-shadow: 0 4px 0 #172944;
+  transition: 0.2s;
+}
+
+.launch-button:hover {
+  background: #3d5d88;
+  transform: translateY(-2px);
+}
+
+.feedback-button {
+  display: inline-block;
+  background: #c49b4a;
+  color: #243b60;
+  text-decoration: none;
+  padding: 13px 24px;
+  border-radius: 25px;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.feedback-button:hover {
+  background: #d8b66d;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #243b60;
+  color: #e8dfca;
+  margin-top: 45px;
+  border-top: 5px solid #c49b4a;
+}
+
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 30px;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 8px;
+  }
+
+  .card {
+    padding: 20px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+  <!-- School building on a folded map logo -->
+  <svg class="logo" viewBox="0 0 120 95"
+       xmlns="http://www.w3.org/2000/svg">
+
+    <path d="M8 65 L35 49 L60 62 L86 46 L112 61
+             L112 83 L86 69 L60 84 L35 70 L8 85 Z"
+          fill="#e8c982" stroke="#f6e7c1"
+          stroke-width="2"/>
+
+    <path d="M35 49 L35 29 L60 13 L86 29 L86 49"
+          fill="#f8e7b8" stroke="#243b60"
+          stroke-width="3"/>
+
+    <path d="M29 30 L60 10 L92 30"
+          fill="none" stroke="#c49b4a"
+          stroke-width="5" stroke-linecap="round"/>
+
+    <rect x="45" y="34" width="30" height="19"
+          fill="#9bb6cf" stroke="#243b60"
+          stroke-width="2"/>
+
+    <rect x="56" y="41" width="9" height="12"
+          fill="#243b60"/>
+
+    <path d="M60 4 V12 M55 8 H65"
+          stroke="#f0cf82" stroke-width="2.5"/>
+
+  </svg>
+
+  <h1>North Student Hub</h1>
+  <p>Naperville North High School • Student-made resource</p>
+  <p>Explore your school. Find your way. Stay connected.</p>
+
+  <nav>
+    <a href="#map">Indoor Map</a>
+    <a href="#feedback">Feedback</a>
+  </nav>
+
+</header>
+
+<main>
+
+  <section class="card">
+    <h2>Welcome to North Student Hub!</h2>
+    <p>
+      Your student-made guide to Naperville North.
+      Explore the school, find helpful resources, and
+      help make student life easier.
+    </p>
+  </section>
+
+  <section class="card map-area" id="map">
+
+    <div class="compass">🧭</div>
+
+    <h2>Explore the Indoor School Map</h2>
+
+    <p>
+      Need help finding a classroom, hallway, or
+      another location? Open the interactive map below.
+    </p>
+
+    <a
+      class="launch-button"
+      href="https://app.mappedin.com/map/6b0e3013520c7c000c128ccc"
+      target="_blank"
+      rel="noopener noreferrer">
+      Launch Interactive Map ↗
+    </a>
+
+    <p style="font-size:13px; margin-top:18px;">
+      The interactive map opens in a new tab.
+    </p>
+
+  </section>
+
+  <section class="card" id="feedback">
+
+    <h2>Help Improve North Student Hub</h2>
+
+    <p>
+      Have an idea, suggestion, or something you'd like
+      to see added? Your feedback helps make this
+      website better for everyone.
+    </p>
+
+    <a
+      class="feedback-button"
+      href="https://docs.google.com/forms/d/1UM3m6ovXRo2dHYUUwcgv6phbDl0iTkU7fphpUUU-DgE/viewform"
+      target="_blank"
+      rel="noopener noreferrer">
+      Share Feedback
+    </a>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>Made by a North student</p>
+  <p>Use official school sources for current information.</p>
+</footer>
+
+</body>
+</html>
